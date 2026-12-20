@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公用的公主(黄豌豆)_童话绘本与亲子共读_黄豌豆公主故事解析</title>
+<meta name="description" content="公用的公主(黄豌豆)品牌官网，提供黄豌豆公主童话绘本、亲子共读指南、故事主题解析与线下阅读活动，让经典豌豆公主故事成为全家共享的温暖时光。">
+<meta name="keywords" content="公用的公主,黄豌豆,黄豌豆公主,豌豆公主绘本,亲子共读,童话故事">
+<meta name="author" content="公用的公主(黄豌豆)">
+<meta property="og:title" content="公用的公主(黄豌豆)｜让每个家庭共享一颗黄豌豆的温柔">
+<meta property="og:description" content="黄豌豆公主童话绘本、亲子共读指南与故事主题解析，陪伴孩子读懂经典里的细腻与真诚。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='55' r='38' fill='%23f2b705'/><circle cx='50' cy='42' r='30' fill='%23f7d94c'/><circle cx='50' cy='58' r='14' fill='%23c98a00'/></svg>">
+<style>
+:root{
+  --brand:#2f6b5f;
+  --brand-dark:#1f473f;
+  --brand-light:#e6f2ee;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e0;
+  --ink:#1d2b28;
+  --ink-soft:#4a5d59;
+  --line:#d7e3df;
+  --bg:#f7fbf9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,71,63,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:var(--brand-dark);
+  color:#dcece7;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--brand-dark);letter-spacing:.01em}
+.logo .pea{
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:radial-gradient(circle at 34% 30%,#fff3bf,#e8a33d 62%,#c07d13);
+  box-shadow:inset -2px -3px 6px rgba(120,75,0,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.92rem;color:var(--brand-dark);font-weight:700;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s ease,color .2s ease;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(145deg,var(--brand) 0%,var(--brand-dark) 55%,#17322c 100%);
+  z-index:-2;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:48vw;height:48vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,163,61,.35),transparent 62%);z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);color:#f6e7c4;border:1px solid rgba(246,231,196,.35);
+  border-radius:999px;padding:.28rem .85rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{
+  color:#fff;font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{color:#d5e7e2;font-size:clamp(.98rem,1.7vw,1.1rem);max-width:36em;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#3a2600;box-shadow:0 8px 20px rgba(232,163,61,.35)}
+.btn-primary:hover{background:#f5b450}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.32);
+  border:6px solid rgba(255,255,255,.16);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(transparent,rgba(10,26,22,.82));color:#eaf5f1;font-size:.85rem;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.5rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.7rem .8rem;color:#dff1eb;
+}
+.hero-stats strong{display:block;color:var(--accent);font-size:1.25rem;line-height:1.3}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.4;margin:0 0 .7rem;color:var(--ink)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);margin:0 0 .55rem;color:var(--brand-dark)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.alt-bg{background:linear-gradient(180deg,#eef6f3 0%,var(--bg) 100%)}
+
+/* ---------- 关于 ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.about-grid figure img{aspect-ratio:5/4;object-fit:cover}
+.about-grid figure figcaption{
+  position:absolute;bottom:0;left:0;right:0;padding:.7rem .9rem;
+  background:linear-gradient(transparent,rgba(20,45,40,.78));color:#eaf5f1;font-size:.82rem;
+}
+.fact-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.65rem;align-items:flex-start;color:var(--ink-soft)}
+.fact-list li::before{
+  content:"●";color:var(--accent);font-size:.7rem;line-height:2;flex:0 0 auto;
+}
+
+/* ---------- 故事解析卡片 ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(31,71,63,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6cc}
+.card .tag{
+  align-self:flex-start;background:var(--accent-soft);color:#8a5a00;
+  border-radius:999px;padding:.12rem .65rem;font-size:.76rem;font-weight:700;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.94rem;margin-bottom:1rem}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #cfe4dc;border-radius:999px;padding:.28rem .75rem;font-size:.84rem;font-weight:700;
+  transition:background .2s ease,color .2s ease,transform .15s ease;
+}
+.like-btn:hover{background:#d8ece5}
+.like-btn.liked{background:var(--accent);color:#3a2600;border-color:#e0972b}
+.like-btn:active{transform:scale(.95)}
+.star-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink-soft);
+  padding:.28rem .7rem;font-size:.84rem;font-weight:700;transition:all .2s ease;
+}
+.star-btn:hover{border-color:var(--accent);color:#8a5a00}
+.star-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.62rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);font-size:.94rem;color:var(--ink);font-family:inherit;
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,95,.15)}
+.chip-row{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 0}
+.empty-tip{
+  display:none;background:var(--accent-soft);border:1px dashed var(--accent);
+  border-radius:var(--radius);padding:1.2rem;color:#7a5000;text-align:center;font-weight:600;
+}
+
+/* ---------- 共读指南 ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--white);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.4rem;font-weight:800;color:rgba(47,107,95,.10);
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.93rem;margin-bottom:0}
+
+/* ---------- 活动 ---------- */
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.event{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.event:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.event img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.event .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.event .date{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.05em;margin-bottom:.35rem}
+.event h3{font-size:1.02rem}
+.event p{font-size:.92rem}
+.event .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-soft)}
+
+/* ---------- 问答 ---------- */
+.faq{display:grid;gap:.8rem;max-width:56em}
+details.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1.1rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+details.faq-item[open]{border-color:#a9cec2;box-shadow:0 6px 18px rgba(31,71,63,.07)}
+details.faq-item summary{
+  list-style:none;cursor:pointer;padding:.9rem 0;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"＋";color:var(--accent);font-weight:800;font-size:1.05rem;flex:0 0 auto;transition:transform .2s ease;
+}
+details.faq-item[open] summary::after{content:"－"}
+details.faq-item p{font-size:.93rem;padding-bottom:.9rem;margin:0}
+
+/* ---------- 底部 ---------- */
+footer.site{
+  background:var(--brand-dark);color:#c8ddd6;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site p{color:#b6cfc8;font-size:.9rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#cfe3dd}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fbab2;
+}
+.peak-btn{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(31,71,63,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;
+}
+.peak-btn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.peak-btn:hover{background:var(--brand-dark)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2b28;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 搜索高亮 ---------- */
+mark.hit{background:#ffe9a8;color:#5a3d00;border-radius:3px;padding:0 2px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .about-grid figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(31,71,63,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:26rem}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.main a{display:block;padding:.65rem .9rem;border-radius:10px;font-size:1rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  .card{padding:1.15rem}
+  .section-head{margin-bottom:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toast{width:min(90vw,22rem);text-align:center}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto}
+  .wrap{width:min(100% - 1.6rem,var(--max))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>黄豌豆儿童阅读工作室 · 亲子共读内容持续更新</span>
+    <span>本期更新：2026年12月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="公用的公主 黄豌豆 首页">
+      <span class="pea" aria-hidden="true"></span>
+      <span>公用的公主（黄豌豆）</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于黄豌豆</a></li>
+        <li><a href="#story">故事解析</a></li>
+        <li><a href="#guide">共读指南</a></li>
+        <li><a href="#events">阅读活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">公用绘本 · 共享阅读</span>
+        <h1 id="heroTitle">公用的公主（黄豌豆）<em>，让每个家庭共享一颗黄豌豆的温柔</em></h1>
+        <p class="lead">
+          一颗小到几乎看不见的黄豌豆，垫在二十层床垫之下，却牵动了一整夜的安睡。
+          「公用的公主（黄豌豆）」以经典豌豆公主故事为原点，做的是同一件事：
+          让好故事不被少数人独占，而是被更多家庭共享、共读、共同讲述。
+          我们整理黄豌豆公主的故事脉络、主题解析与亲子共读方法，
+          也把绘本与线下阅读活动带给城市里的每一个阅读角。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读故事解析</a>
+          <a class="btn btn-ghost" href="#guide">获取共读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>20层</strong><span>床垫下的黄豌豆</span></div>
+          <div><strong>36期</strong><span>共读主题内容</span></div>
+          <div><strong>128场</strong><span>社区共享阅读活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/huangwandou-hero/960/720" width="960" height="720" loading="eager" alt="公用的公主黄豌豆绘本封面插画，金色黄豌豆置于层叠床垫与柔软被褥之间，营造童话阅读氛围">
+        <figcaption>黄豌豆公主绘本主视觉：一颗小小的黄豌豆，与二十层床垫的温柔对决。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 关于 ============ -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About</p>
+        <h2 id="aboutTitle">关于「公用的公主（黄豌豆）」：一颗被共享的豌豆</h2>
+        <p>
+          我们把「公用」两个字放在前面，是因为好故事的价值不在收藏，而在流动。
+          黄豌豆公主的故事流传了两个多世纪，它关于细致的感受力、关于真诚的辨认，
+          也关于那些被忽略的、微小的存在。我们相信，这些内容值得像黄豌豆一样被反复传递。
+        </p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>我们是谁</h3>
+          <p>
+            「公用的公主（黄豌豆）」是一个以经典童话为核心内容源的家庭阅读品牌，
+            专注黄豌豆公主故事的绘本改编、主题解读与共读方法研究。
+            我们不做夸张的情节改造，而是尽量保留故事原本的质感——
+            那种近乎固执的细腻，和对柔软床铺的真实感知。
+          </p>
+          <p>
+            过去一年里，我们围绕黄豌豆公主推出了 36 期共读主题内容，
+            覆盖睡前故事、亲子对话、情节复述与延伸写作四类练习；
+            同时在社区图书馆、幼儿园与亲子书店举办了 128 场共享阅读活动，
+            让这个故事在真实的阅读场景里被一次次翻开。
+          </p>
+          <ul class="fact-list">
+            <li>内容原则：尊重原著精神，强调感受力与观察力的培养。</li>
+            <li>绘本风格：暖黄与深青主色，颗粒感纸张质感，适合低年级儿童与亲子共读。</li>
+            <li>服务范围：绘本内容、共读方案、社区阅读活动与教师阅读工作坊。</li>
+            <li>更新节奏：每月推出一期黄豌豆公主主题内容，每季度更新共读指南。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/huangwandou-about/900/720" width="900" height="720" loading="lazy" alt="亲子共读黄豌豆公主绘本的场景，孩子与家长一起翻阅绘本中的黄色豌豆插画">
+          <figcaption>共享阅读现场：孩子与家长一起翻阅黄豌豆公主绘本，讨论床垫下的那颗小豌豆。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 故事解析（含筛选 + 点赞 + 收藏） ============ -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Story Notes</p>
+        <h2 id="storyTitle">黄豌豆公主故事解析：五篇文章，读懂二十层床垫</h2>
+        <p>
+          我们用五篇主题文章拆解豌豆公主的核心：情节脉络、人物性格、真假辨认、感官细节与共享意义。
+          支持关键词搜索与标签筛选，点选点赞或收藏即可记录你的阅读偏好。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="storySearch" placeholder="搜索文章标题或关键词，例如：床垫、公主、黄豌豆" aria-label="搜索故事解析文章">
+        <div class="chip-row" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="情节">情节</button>
+          <button class="chip" data-tag="人物">人物</button>
+          <button class="chip" data-tag="主题">主题</button>
+          <button class="chip" data-tag="共读">共读</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">共 5 篇文章，按相关度排列。</p>
+
+      <div class="cards" id="storyCards">
+        <article class="card" data-tag="情节" data-title="黄豌豆公主情节脉络：从雨夜敲门到二十层床垫">
+          <span class="tag">情节</span>
+          <h3>黄豌豆公主情节脉络：从雨夜敲门到二十层床垫</h3>
+          <p>雨夜、敲门、湿透的衣物，到王后悄悄藏起的那颗黄豌豆——故事的结构异常简洁，却层层推进。这篇文章按时间线梳理五幕：相遇、测试、追问、辨认与结局，并解释为什么「一夜睡眠」成为最有力的判断依据。</p>
+          <div class="meta-row">
+            <button class="like-btn" type="button" data-likes="42" aria-pressed="false">♡ 点赞 <b>42</b></button>
+            <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-title="公主的性格转向：敏感是一种能力，不是麻烦">
+          <span class="tag">人物</span>
+          <h3>公主的性格转向：敏感是一种能力，不是麻烦</h3>
+          <p>在多数改编里，公主只是被测试的对象。但在原作里，她主动说出了自己的身体感受——这是全天唯一诚实的证词。文章讨论：为什么被珍视的「敏感」，其实是分辨真实与虚假的基础能力。</p>
+          <div class="meta-row">
+            <button class="like-btn" type="button" data-likes="37" aria-pressed="false">♡ 点赞 <b>37</b></button>
+            <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主题" data-title="共享的意义：公用的公主，属于每一个听故事的人">
+          <span class="tag">主题</span>
+          <h3>共享的意义：公用的公主，属于每一个听故事的人</h3>
+          <p>「公用」并非稀释故事，而是让故事重新流动。文章从童话的集体流传史出发，谈黄豌豆公主如何在不同年代被反复转述，以及今天我们为什么仍然需要把它讲给下一批孩子听。</p>
+          <div class="meta-row">
+            <button class="like-btn" type="button" data-likes="51" aria-pressed="false">♡ 点赞 <b>51</b></button>
+            <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主题" data-title="感官细节的力量：黄豆、床垫与被褥的质感描写">
+          <span class="tag">主题</span>
+          <h3>感官细节的力量：黄豆、床垫与被褥的质感描写</h3>
+          <p>一颗黄豌豆能带来什么？文章细读原作中的触觉描写与数量设定：二十层床垫、二十床鸭绒被，以及被遗忘在褥子下的那颗小豆。数量越夸张，感受越具体，这是一堂关于写作细节的示范课。</p>
+          <div class="meta-row">
+            <button class="like-btn" type="button" data-likes="29" aria-pressed="false">♡ 点赞 <b>29</b></button>
+            <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="共读" data-title="共读设计：三个提问，带孩子回到故事现场">
+          <span class="tag">共读</span>
+          <h3>共读设计：三个提问，带孩子回到故事现场</h3>
+          <p>读完黄豌豆公主，先别急着讲道理。文章给出三段可直接使用的提问脚本：问感受、问选择、问改变，帮助家长把一次安静的睡前共读，变成孩子自己的一次小小表达。</p>
+          <div class="meta-row">
+            <button class="like-btn" type="button" data-likes="63" aria-pressed="false">♡ 点赞 <b>63</b></button>
+            <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的黄豌豆公主文章，试试更短的关键词，或切换到「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- ============ 共读指南 ============ -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Reading Guide</p>
+        <h2 id="guideTitle">黄豌豆公主亲子共读指南：四步读完，一夜好眠</h2>
+        <p>
+          共读不是朗读比赛，也不是道德课。好的黄豌豆公主共读，能让孩子在故事的柔软里，
+          自己摸到那颗小豌豆。下面是我们在社区活动中反复打磨的四步流程，耗时约十五分钟。
+        </p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>暖场：先聊聊床</h3>
+          <p>读之前问一句：你睡过最舒服的一张床是什么样？让孩子描述枕头、被子与床垫的触感。黄豌豆公主的故事从身体感受开始，暖场也应当从感受开始。</p>
+        </div>
+        <div class="step">
+          <h3>朗读：慢一点，留白</h3>
+          <p>遇到「二十层床垫」「二十床鸭绒被」时放慢语速，把数字念清楚。数字是故事的节奏，也是孩子感到滑稽与好奇的地方，不要一口气滑过去。</p>
+        </div>
+        <div class="step">
+          <h3>提问：三个开放式问题</h3>
+          <p>问感受——公主睡不着时是什么感觉？问选择——如果是你，会说出真相吗？问改变——为什么雨夜里她还要敲门？问题不必有标准答案，孩子说完就行。</p>
+        </div>
+        <div class="step">
+          <h3>收尾：回到今夜</h3>
+          <p>合上书时，把故事带回现实：今晚你的枕头舒服吗？有没有一颗「让你不舒服的小豌豆」？不急着给结论，让故事陪孩子入睡即可。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 活动 ============ -->
+  <section id="events" class="alt-bg" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Events</p>
+        <h2 id="eventsTitle">黄豌豆公主共享阅读活动：把故事放在更多人之间</h2>
+        <p>
+          共享阅读的意义，在于同一个故事被不同的人同时握住。以下为近期面向家庭与社区的黄豌豆公主主题活动，
+          每场都配有绘本、共读引导员与延伸手工，适合带孩子、邻里或班级一同参加。
+        </p>
+      </div>
+      <div class="events">
+        <article class="event">
+          <img src="https://picsum.photos/seed/huangwandou-event1/800/500" width="800" height="500" loading="lazy" alt="社区图书馆内的黄豌豆公主绘本共读活动，孩子们围坐听故事">
+          <div class="body">
+            <p class="date">2026年12月 13日</p>
+            <h3>雨夜故事会：黄豌豆公主专场</h3>
+            <p>模拟原作的雨夜氛围，关灯、点暖光，用声音完成一次沉浸朗读，随后进行床垫与豌豆的手工体验。</p>
+            <div class="foot">
+              <span>社区阅读角 · 免费</span>
+              <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="event">
+          <img src="https://picsum.photos/seed/huangwandou-event2/800/500" width="800" height="500" loading="lazy" alt="亲子家庭在书店中共同阅读黄豌豆公主绘本并讨论故事细节">
+          <div class="body">
+            <p class="date">2027年1月 10日</p>
+            <h3>共享书架：一颗黄豌豆的旅行</h3>
+            <p>绘本漂流计划启动场，每本黄豌豆公主绘本附一枚阅读卡，记录它经过的家庭与孩子的声音。</p>
+            <div class="foot">
+              <span>亲子书店 · 报名制</span>
+              <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="event">
+          <img src="https://picsum.photos/seed/huangwandou-event3/800/500" width="800" height="500" loading="lazy" alt="家长工作坊中使用黄豌豆公主绘本学习共读引导方法">
+          <div class="body">
+            <p class="date">2027年2月 21日</p>
+            <h3>家长工作坊：把提问还给故事</h3>
+            <p>面向学龄前与低年级家长，练习如何用开放式问题替代说教，现场演练黄豌豆公主共读脚本。</p>
+            <div class="foot">
+              <span>阅读工作室 · 小班</span>
+              <button class="star-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 问答 ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于黄豌豆公主的常见问答</h2>
+        <p>共读过程中最常被家长和孩子问到的四个问题，点开即可查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>黄豌豆公主适合几岁的孩子阅读？</summary>
+          <p>三岁以上的孩子就能听懂故事梗概，五岁到八岁是理解「判断与感觉」层面的黄金期。低龄儿童更关注床垫的层数与豌豆的触感，年龄稍大的孩子则会对「公主为什么会被认出」产生兴趣，可以顺势聊到诚实与观察。</p>
+        </details>
+        <details class="faq-item">
+          <summary>「公用的公主」这个说法是什么意思？</summary>
+          <p>它指向故事的共享性。黄豌豆公主在漫长流传中被无数家庭、讲者与绘者反复讲述，任何一个人都不独占它。我们把它当作一份公共的温柔：谁都可以借一颗黄豌豆，讲一遍自己的版本。</p>
+        </details>
+        <details class="faq-item">
+          <summary>孩子问「二十层床垫真的会有感觉吗」，怎么回答？</summary>
+          <p>可以先承认这是童话的夸张，再一起算算：二十层床垫大约有多高？如果藏一颗豌豆在底下，躺在最上面的人会感觉到吗？多数时候，讨论的过程比答案更有价值，孩子会自己得出结论：故事放大了「细微的感受」。</p>
+        </details>
+        <details class="faq-item">
+          <summary>故事里的公主为什么一定要被「测试」？</summary>
+          <p>在原作中，测试由王后完成，公主并不知道。这个设定留给读者一个问题：我们如何辨认一个人真实的感受？文章《公主的性格转向》对此有更完整的讨论，核心观点是——被珍视的敏感，是分辨真实的能力。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>公用的公主（黄豌豆）</h4>
+        <p>
+          一个以黄豌豆公主为核心的共享阅读品牌。我们整理故事、设计共读、举办活动，
+          让一颗小小的黄豌豆，走进更多家庭与社区的书架。
+        </p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于黄豌豆</a></li>
+          <li><a href="#story">故事解析</a></li>
+          <li><a href="#guide">共读指南</a></li>
+          <li><a href="#events">阅读活动</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：read@huangwandou.example</li>
+          <li>工作时间：周一至周六 9:30–18:00</li>
+          <li>阅读空间：城市社区阅读角 · 亲子书店</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 公用的公主（黄豌豆）· 共享阅读内容实践</span>
+      <span>关键词：公用的公主 · 黄豌豆 · 黄豌豆公主绘本</span>
+    </div>
+  </div>
+</footer>
+
+<button class="peak-btn" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "公用的公主（黄豌豆）",
+  "alternateName": "黄豌豆公主共享阅读",
+  "url": "https://huangwandou.example/",
+  "inLanguage": "zh-CN",
+  "description": "公用的公主（黄豌豆）品牌官网，提供黄豌豆公主童话绘本、亲子共读指南、故事主题解析与线下共享阅读活动。",
+  "keywords": "公用的公主,黄豌豆,黄豌豆公主,豌豆公主绘本,亲子共读",
+  "publisher": {
+    "@type": "Organization",
+    "name": "公用的公主（黄豌豆）阅读工作室",
+    "email": "read@huangwandou.example"
+  }
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove("show");
+    }, 2000);
+  }
+
+  /* ---------- 1. 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭" : "菜单";
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* ---------- 2. 导航高亮（滚动联动） ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute("href"));
+  }).filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- 3. 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById("storySearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#storyCards .card"));
+  var note = document.getElementById("filterNote");
+  var emptyTip = document.getElementById("emptyTip");
+  var activeTag = "all";
+
+  function applyFilter() {
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var title = (card.getAttribute("data-title") || "").toLowerCase();
+      var tag = card.getAttribute("data-tag") || "";
+      var text = (card.textContent || "").toLowerCase();
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchTag = activeTag === "all" || tag === activeTag;
+      var show = matchQ && matchTag;
+      card.style.display = show ? "" : "none";
+      if (show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? "block" : "none";
+    note.textContent = "共显示 " + shown + " 篇文章" + (q ? "，关键词：" + searchInput.value.trim() : "") + "。";
+  }
+
+  searchInput.addEventListener("input", applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("active"); });
+      chip.classList.add("active");
+      activeTag = chip.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+
+  /* ---------- 4. 点赞状态切换 ---------- */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".like-btn");
+    if (!btn) return;
+    var liked = btn.classList.toggle("liked");
+    var base = parseInt(btn.getAttribute("data-likes"), 10) || 0;
+    var numEl = btn.querySelector("b");
+    var current = base + (liked ? 1 : 0);
+    numEl.textContent = current;
+    btn.setAttribute("aria-pressed", liked ? "true" : "false");
+    btn.innerHTML = (liked ? "♥ 已赞 " : "♡ 点赞 ") + "<b>" + current + "</b>";
+    toast(liked ? "已点赞，感谢你让黄豌豆继续流动" : "已取消点赞");
+  });
+
+  /* ---------- 5. 收藏状态切换 ---------- */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".star-btn");
+    if (!btn) return;
+    var saved = btn.classList.toggle("saved");
+    btn.setAttribute("aria-pressed", saved ? "true" : "false");
+    btn.textContent = saved ? "★ 已收藏" : "收藏";
+    toast(saved ? "已收藏到你的黄豌豆书架" : "已取消收藏");
+  });
+
+  /* ---------- 6. 回到顶部 ---------- */
+  var backTop = document.getElementById("backTop");
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      backTop.classList.toggle("show", window.scrollY > 520);
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  backTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+})();
+</script>
+</body>
+</html>
